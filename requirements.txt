@@ -1,0 +1,8 @@
+gradio==5.50.0
+yfinance==1.8.0
+pandas==2.3.3
+numpy==2.5.3
+plotly==7.1.0
+statsmodels==0.15.0
+vaderSentiment==3.3.2
+requests==2.34.2
