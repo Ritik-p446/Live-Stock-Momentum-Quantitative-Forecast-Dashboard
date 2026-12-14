@@ -1,7 +1,5 @@
 # Stock Momentum & News Sentiment Dashboard
 
-CPSC 4820 Data Visualization: Ritik, Manveen, Marco
-
 **Live version:** https://huggingface.co/spaces/Aiperditosr/stock-momentum-dashboard
 
 This guide shows how to run the dashboard on your own computer. It takes about 10 minutes.
